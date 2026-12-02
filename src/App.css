@@ -319,46 +319,6 @@ a {
   font-weight: 700;
 }
 
-/* ORIGINAL API COMPONENT */
-
-.teacher-code-section {
-  margin-top: 60px;
-  padding: 25px;
-  background: white;
-  border-radius: 20px;
-  overflow-x: auto;
-}
-
-.teacher-code-section h2 {
-  color: #173b67;
-  margin-bottom: 12px;
-}
-
-.teacher-code-section > p {
-  color: #7a8da2;
-  margin-bottom: 25px;
-  line-height: 1.7;
-}
-
-.teacher-code-section table {
-  border-collapse: collapse;
-  width: 100%;
-  min-width: 700px;
-  font-size: 13px;
-}
-
-.teacher-code-section th {
-  background: #e7f3fd;
-  color: #173b67;
-}
-
-.teacher-code-section th,
-.teacher-code-section td {
-  padding: 12px;
-  border: 1px solid #dce8f2;
-  text-align: left;
-}
-
 /* ABOUT PAGE */
 
 .page-container {
