@@ -358,7 +358,7 @@ function Home() {
         </a>
       </section>
 
-      {/* TEACHER'S ORIGINAL API COMPONENT */}
+      
       <div className="teacher-code-section">
 
         <h2>Weather API Demonstration</h2>
